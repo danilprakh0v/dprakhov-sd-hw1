@@ -1,0 +1,14 @@
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/bin/Debug/net9.0/SD-HW-1-PrakhovDanil
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/bin/Debug/net9.0/SD-HW-1-PrakhovDanil.deps.json
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/bin/Debug/net9.0/SD-HW-1-PrakhovDanil.runtimeconfig.json
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/bin/Debug/net9.0/SD-HW-1-PrakhovDanil.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/bin/Debug/net9.0/SD-HW-1-PrakhovDanil.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.AssemblyInfoInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.AssemblyInfo.cs
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.csproj.CoreCompileInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/refint/SD-HW-1-PrakhovDanil.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/SD-HW-1-PrakhovDanil.genruntimeconfig.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/SD-HW-1-PrakhovDanil/obj/Debug/net9.0/ref/SD-HW-1-PrakhovDanil.dll

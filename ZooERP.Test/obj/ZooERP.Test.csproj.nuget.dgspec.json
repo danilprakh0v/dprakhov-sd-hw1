@@ -1,0 +1,276 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Test/ZooERP.Test.csproj": {}
+  },
+  "projects": {
+    "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/ZooERP.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/ZooERP.Application.csproj",
+        "projectName": "ZooERP.Application",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/ZooERP.Application.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj",
+        "projectName": "ZooERP.Core",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/ZooERP.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/ZooERP.Infrastructure.csproj",
+        "projectName": "ZooERP.Infrastructure",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/ZooERP.Infrastructure.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Test/ZooERP.Test.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Test/ZooERP.Test.csproj",
+        "projectName": "ZooERP.Test",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Test/ZooERP.Test.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Test/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/ZooERP.Application.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Application/ZooERP.Application.csproj"
+              },
+              "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Core/ZooERP.Core.csproj"
+              },
+              "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/ZooERP.Infrastructure.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/ZooERP.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.0.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

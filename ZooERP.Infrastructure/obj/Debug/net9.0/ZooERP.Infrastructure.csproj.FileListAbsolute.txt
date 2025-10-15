@@ -1,0 +1,15 @@
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/bin/Debug/net9.0/ZooERP.Infrastructure.deps.json
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/bin/Debug/net9.0/ZooERP.Infrastructure.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/bin/Debug/net9.0/ZooERP.Infrastructure.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/bin/Debug/net9.0/ZooERP.Core.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/bin/Debug/net9.0/ZooERP.Core.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.csproj.AssemblyReference.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.AssemblyInfoInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.AssemblyInfo.cs
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.I.334AA500.Up2Date
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/refint/ZooERP.Infrastructure.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ref/ZooERP.Infrastructure.dll
