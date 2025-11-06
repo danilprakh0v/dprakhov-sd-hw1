@@ -22,3 +22,4 @@
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.ConsoleApp/obj/Debug/net9.0/ZooERP.ConsoleApp.pdb
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.ConsoleApp/obj/Debug/net9.0/ZooERP.ConsoleApp.genruntimeconfig.cache
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.ConsoleApp/obj/Debug/net9.0/ref/ZooERP.ConsoleApp.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.ConsoleApp/obj/Debug/net9.0/ZooERP.ConsoleApp.sourcelink.json

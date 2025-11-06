@@ -13,3 +13,4 @@
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/refint/ZooERP.Infrastructure.dll
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.pdb
 /Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ref/ZooERP.Infrastructure.dll
+/Users/danilprakhov/RiderProjects/SD-HW-Zoo-ConsoleProj/ZooERP.Infrastructure/obj/Debug/net9.0/ZooERP.Infrastructure.sourcelink.json
